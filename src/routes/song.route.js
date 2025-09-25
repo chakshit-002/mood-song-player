@@ -15,7 +15,7 @@ router.post('/myMoodSong', upload.single("songFile"), async (req, res) => {
         songName: req.body.songName,
         singerName: req.body.singerName,
         moodName: req.body.moodName,
-        songFile: req.file.path  // yeh DB me save hoga
+        songFile: fileData.url  // yeh DB me save hoga
     });
     res.status(201).json({
         message: 'Song Created Successfully',
